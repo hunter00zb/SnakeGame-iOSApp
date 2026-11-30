@@ -4,7 +4,7 @@
 
 格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)。
 
-## [1.0.0] - 2024-XX-XX
+## [1.0.0] - 2026-05-12
 
 ### 首次发布
 
