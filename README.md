@@ -11,7 +11,7 @@
 <img width="1080" height="2134" alt="wecom-temp-145217-d9c7b99f3efb55a6fe1272c3b5fdb69b" src="https://github.com/user-attachments/assets/48ce2cb8-08be-4a50-8cd1-e9cbd04dd85c" />
 
 
-[功能特点](#功能特点) • [快速开始](#快速开始) • [项目结构](#项目结构) • [开发指南](#开发指南) • [版本迭代说明](#版本迭代说明)
+[功能特点](#功能特点) • [快速开始](#快速开始) • [项目结构](#项目结构) • [开发指南](#开发指南) • [版本迭代说明 / Changelog](#版本迭代说明--changelog)
 
 </div>
 
@@ -145,7 +145,7 @@ SnakeGame-iOSApp/
 
 ---
 
-## 版本迭代说明
+## 版本迭代说明 / Changelog
 
 | 版本 | 日期 | 变更内容 |
 |------|------|---------|
